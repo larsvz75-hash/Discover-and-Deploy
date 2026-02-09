@@ -1,0 +1,116 @@
+[
+    {
+        "ip": "10.0.2.14",
+        "port": 2003,
+        "lab_name": "LAB01",
+        "type": "RT",
+        "number": 2,
+        "interfaces": [
+            {
+                "interface": "GigabitEthernet0/0",
+                "status": "connected",
+                "vlan": "routed",
+                "active": true
+            },
+            {
+                "interface": "GigabitEthernet0/1",
+                "status": "naar",
+                "vlan": "1",
+                "active": false
+            },
+            {
+                "interface": "GigabitEthernet0/2",
+                "status": "disabled",
+                "vlan": "1",
+                "active": false
+            },
+            {
+                "interface": "GigabitEthernet0/3",
+                "status": "notconnect",
+                "vlan": "1",
+                "active": false
+            },
+            {
+                "interface": "GigabitEthernet1/0",
+                "status": "notconnect",
+                "vlan": "13",
+                "active": false
+            },
+            {
+                "interface": "GigabitEthernet1/1",
+                "status": "notconnect",
+                "vlan": "1",
+                "active": false
+            },
+            {
+                "interface": "GigabitEthernet1/2",
+                "status": "notconnect",
+                "vlan": "1",
+                "active": false
+            },
+            {
+                "interface": "GigabitEthernet1/3",
+                "status": "notconnect",
+                "vlan": "1",
+                "active": false
+            }
+        ]
+    },
+    {
+        "ip": "10.0.2.14",
+        "port": 2004,
+        "lab_name": "LAB01",
+        "type": "SW",
+        "number": 3,
+        "interfaces": [
+            {
+                "interface": "GigabitEthernet0/0",
+                "status": "connected",
+                "vlan": "routed",
+                "active": true
+            },
+            {
+                "interface": "GigabitEthernet0/1",
+                "status": "naar",
+                "vlan": "1",
+                "active": false
+            },
+            {
+                "interface": "GigabitEthernet0/2",
+                "status": "disabled",
+                "vlan": "1",
+                "active": false
+            },
+            {
+                "interface": "GigabitEthernet0/3",
+                "status": "notconnect",
+                "vlan": "1",
+                "active": false
+            },
+            {
+                "interface": "GigabitEthernet1/0",
+                "status": "notconnect",
+                "vlan": "13",
+                "active": false
+            },
+            {
+                "interface": "GigabitEthernet1/1",
+                "status": "notconnect",
+                "vlan": "1",
+                "active": false
+            },
+            {
+                "interface": "GigabitEthernet1/2",
+                "status": "notconnect",
+                "vlan": "1",
+                "active": false
+            },
+            {
+                "interface": "GigabitEthernet1/3",
+                "status": "notconnect",
+                "vlan": "1",
+                "active": false
+            }
+        ]
+    }
+]
